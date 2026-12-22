@@ -1,0 +1,5 @@
+sim/*.vvp
+sim/*.vcd
+logs/*.log
+*.odb
+*.def
